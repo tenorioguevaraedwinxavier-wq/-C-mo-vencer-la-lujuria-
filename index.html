@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚔️ Vencer la Lujuria · Pastor Romel Tenorio M.</title>
+  <!-- Fuente clásica y moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&display=swap" rel="stylesheet">
+  <!-- Font Awesome (iconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0b0a0c;
+      background-image: radial-gradient(circle at 20% 30%, #1a0f1a 0%, #080508 100%);
+      min-height: 100vh;
+      padding: 2rem 1.5rem;
+      display: flex;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      color: #f0eaf0;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 880px;
+      width: 100%;
+      background: rgba(10, 8, 12, 0.75);
+      backdrop-filter: blur(3px);
+      border: 1px solid rgba(255, 70, 200, 0.25);
+      box-shadow: 0 0 40px rgba(255, 0, 200, 0.2), 0 0 80px rgba(0, 200, 255, 0.1);
+      padding: 2.5rem 2.2rem;
+      border-radius: 2.5rem;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    /* Efecto neón / clásico */
+    .neon-glow {
+      text-shadow: 0 0 6px #ff3bc0, 0 0 15px #ff00a6, 0 0 30px #b3007a;
+    }
+
+    .neon-glow-blue {
+      text-shadow: 0 0 6px #3bc0ff, 0 0 20px #0088ff, 0 0 40px #004c99;
+    }
+
+    /* Encabezado con fuego y espadas */
+    .header-icon {
+      font-size: 2.8rem;
+      letter-spacing: 0.2rem;
+      filter: drop-shadow(0 0 15px #ff5e00);
+      color: #ffb347;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-weight: 900;
+      font-size: 2.6rem;
+      letter-spacing: 0.05em;
+      background: linear-gradient(135deg, #ffb347, #ff4d6d, #c850c0, #5f9ef0);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 30px rgba(255, 70, 150, 0.6);
+      margin: 0.2rem 0 0.3rem;
+      line-height: 1.2;
+    }
+
+    .subtitulo-pastor {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      align-items: center;
+      border-top: 1px solid rgba(255, 200, 100, 0.2);
+      border-bottom: 1px solid rgba(255, 200, 100, 0.2);
+      padding: 0.8rem 0;
+      margin: 1rem 0 1.8rem;
+      color: #cfc1e6;
+      font-weight: 400;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+    }
+
+    .subtitulo-pastor i {
+      color: #ffb347;
+      margin-right: 8px;
+    }
+
+    .badge-policia {
+      background: rgba(0, 20, 40, 0.5);
+      border-left: 3px solid #3bc0ff;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      color: #a3d0ff;
+      font-weight: 600;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Tarjetas de citas bíblicas */
+    .verse-card {
+      background: rgba(0, 0, 0, 0.45);
+      border-left: 6px solid #ff3bc0;
+      border-radius: 20px;
+      padding: 1.5rem 2rem;
+      margin: 2rem 0;
+      box-shadow: 0 0 30px rgba(255, 0, 200, 0.15);
+      backdrop-filter: blur(4px);
+      transition: 0.2s;
+    }
+
+    .verse-card i {
+      color: #ffb347;
+      margin-right: 12px;
+      font-size: 1.3rem;
+    }
+
+    .verse-card strong {
+      color: #fcdb7a;
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+    }
+
+    .verse-card .ref {
+      display: block;
+      margin-top: 10px;
+      text-align: right;
+      color: #b8a5d4;
+      font-style: italic;
+      letter-spacing: 1px;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 1.7rem;
+      margin: 2.2rem 0 1rem;
+      color: #ffe6b0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px dashed rgba(255, 100, 200, 0.3);
+      padding-bottom: 0.6rem;
+    }
+
+    .section-title i {
+      color: #ff3bc0;
+      filter: drop-shadow(0 0 8px #ff00a6);
+    }
+
+    .section-title .blue-icon {
+      color: #3bc0ff;
+      filter: drop-shadow(0 0 8px #0088ff);
+    }
+
+    .highlight-box {
+      background: rgba(30, 10, 40, 0.6);
+      border-radius: 30px;
+      padding: 1.8rem 2rem;
+      margin: 1.8rem 0;
+      border: 1px solid rgba(255, 70, 200, 0.25);
+      box-shadow: inset 0 0 30px rgba(200, 0, 150, 0.1);
+    }
+
+    .bullet-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .bullet-list li {
+      padding: 0.6rem 0 0.6rem 2.2rem;
+      position: relative;
+      font-weight: 400;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    }
+
+    .bullet-list li i {
+      position: absolute;
+      left: 0;
+      top: 0.7rem;
+      color: #ffb347;
+      width: 1.5rem;
+      text-align: center;
+      font-size: 1.1rem;
+      filter: drop-shadow(0 0 6px #ff8800);
+    }
+
+    .bullet-list .step-icon {
+      color: #3bc0ff;
+    }
+
+    .process-steps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.8rem;
+      justify-content: center;
+      margin: 1rem 0;
+    }
+
+    .process-steps span {
+      background: #19111f;
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      border: 1px solid #ff3bc0;
+      color: #ffb3e6;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      box-shadow: 0 0 12px rgba(255, 0, 200, 0.2);
+    }
+
+    .process-steps span i {
+      margin-right: 8px;
+      color: #ffb347;
+    }
+
+    .preguntas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1rem 0 2rem;
+    }
+
+    .pregunta-item {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 0.8rem 1.2rem;
+      border-radius: 50px;
+      border-left: 4px solid #3bc0ff;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pregunta-item i {
+      color: #ffb347;
+      font-size: 1.2rem;
+    }
+
+    .versiculo-memoria {
+      background: linear-gradient(145deg, #0d0710, #1d1122);
+      border: 2px solid #ffb347;
+      border-radius: 40px;
+      padding: 1.6rem 2rem;
+      text-align: center;
+      margin: 2rem 0;
+      box-shadow: 0 0 40px rgba(255, 200, 0, 0.15);
+    }
+
+    .versiculo-memoria i {
+      color: #ffb347;
+      font-size: 2.2rem;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .versiculo-memoria .texto {
+      font-family: 'Cinzel', serif;
+      font-size: 1.4rem;
+      color: #fae7b3;
+      letter-spacing: 1px;
+    }
+
+    .versiculo-memoria .ref {
+      color: #b8a5d4;
+      margin-top: 8px;
+    }
+
+    .footer-pastor {
+      margin-top: 3rem;
+      padding-top: 1.8rem;
+      text-align: center;
+      border-top: 2px solid rgba(255, 200, 100, 0.15);
+      font-size: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      color: #cbc0e0;
+    }
+
+    .footer-pastor i {
+      color: #ffb347;
+      margin: 0 6px;
+    }
+
+    .footer-pastor .nombre {
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      color: #fadf9e;
+      font-size: 1.2rem;
+    }
+
+    .footer-pastor .ministerio {
+      font-weight: 300;
+      letter-spacing: 1.5px;
+      background: rgba(0, 40, 80, 0.4);
+      padding: 0.3rem 1.5rem;
+      display: inline-block;
+      border-radius: 40px;
+      margin: 0 auto;
+      border: 1px solid #3bc0ff;
+      box-shadow: 0 0 20px rgba(0, 150, 255, 0.2);
+    }
+
+    /* Responsive */
+    @media (max-width: 650px) {
+      .container { padding: 1.5rem; }
+      h1 { font-size: 2rem; }
+      .subtitulo-pastor { flex-direction: column; align-items: start; gap: 0.5rem; }
+      .preguntas { grid-template-columns: 1fr; }
+      .process-steps span { padding: 0.2rem 1rem; }
+      .section-title { font-size: 1.4rem; }
+      .verse-card { padding: 1.2rem; }
+    }
+
+    /* destellos */
+    .glow-text {
+      color: #f0d0ff;
+    }
+
+    .separator-diamond {
+      text-align: center;
+      color: #ff3bc0;
+      font-size: 1.4rem;
+      letter-spacing: 10px;
+      opacity: 0.6;
+      margin: 0.5rem 0;
+    }
+
+    .btn-espiritu {
+      display: inline-block;
+      background: transparent;
+      border: 1px solid #3bc0ff;
+      color: #a3d0ff;
+      padding: 0.3rem 1.8rem;
+      border-radius: 40px;
+      font-weight: 600;
+      box-shadow: 0 0 25px rgba(0, 150, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header con iconos fuego/espadas -->
+  <div class="header-icon">
+    <i class="fas fa-fire"></i> <i class="fas fa-cross"></i> <i class="fas fa-shield-halved"></i> <i class="fas fa-feather"></i>
+  </div>
+  <h1>🔥⚔️ ¿Cómo vencer la lujuria?</h1>
+  
+  <div class="subtitulo-pastor">
+    <span><i class="fas fa-bible"></i> "La batalla no comienza con el acto, sino con el corazón."</span>
+    <span class="badge-policia"><i class="fas fa-shield"></i> Mateo 5:28</span>
+  </div>
+
+  <!-- Cita clave -->
+  <div class="verse-card">
+    <i class="fas fa-quote-left"></i> <strong>“Pero yo os digo que cualquiera que mira a una mujer para codiciarla, ya adulteró con ella en su corazón.”</strong>
+    <span class="ref">— Mateo 5:28</span>
+  </div>
+
+  <p style="font-size: 1.05rem; margin-bottom: 1.5rem; background: rgba(0,0,0,0.3); padding: 1rem 1.5rem; border-radius: 40px; border-left: 3px solid #ffb347;">
+    Vivimos en una generación que normaliza la inmoralidad sexual y presenta la lujuria como algo natural e inevitable. Sin embargo, Jesús llevó el pecado a su verdadera raíz: el corazón. La lujuria no es simplemente una tentación física; es un deseo desordenado que busca satisfacer los apetitos de la carne fuera de la voluntad de Dios.
+  </p>
+
+  <!-- Contexto -->
+  <div class="section-title"><i class="fas fa-scroll"></i> Contexto histórico y teológico</div>
+  <div class="highlight-box">
+    <p><i class="fas fa-gem" style="color:#ffb347; margin-right: 12px;"></i>En el Sermón del Monte (Mateo 5–7), Jesús confronta la interpretación superficial de la Ley que tenían los líderes religiosos. Ellos enseñaban que el adulterio solo ocurría con el acto físico. Pero Cristo revela que Dios mira las intenciones del corazón.</p>
+    <p style="margin-top: 12px;"><i class="fas fa-greek" style="color:#3bc0ff; margin-right: 12px;"></i>La palabra griega traducida como <strong>“codiciar” (epithymeō)</strong> implica desear con intención de poseer o satisfacer un deseo ilícito. No condena reconocer la belleza de una persona, sino alimentar deliberadamente un deseo pecaminoso.</p>
+    <p style="margin-top: 12px; font-style: italic; color: #e6d5f0;">Jesús muestra que el pecado comienza mucho antes de hacerse visible.</p>
+  </div>
+
+  <!-- ¿Qué es la lujuria? -->
+  <div class="section-title"><i class="fas fa-heart-crack" style="color: #ff4d6d;"></i> ¿Qué es la lujuria?</div>
+  <div style="background: #160e1c; border-radius: 30px; padding: 1.2rem 1.8rem; margin-bottom: 1rem;">
+    <p><i class="fas fa-triangle-exclamation" style="color: #ff5e5e; margin-right: 12px;"></i>La lujuria es un deseo sexual desordenado que busca satisfacción fuera del diseño santo de Dios.</p>
+    <p style="margin-top: 10px;">No es el diseño de la sexualidad lo que es malo; Dios creó la sexualidad como un regalo para el matrimonio (<strong>Génesis 2:24-25</strong>). Lo que el pecado ha corrompido es su propósito.</p>
+    <p style="margin-top: 10px; background: rgba(255,0,100,0.05); padding: 0.4rem 1rem; border-radius: 30px; border-left: 4px solid #ff3bc0;">La lujuria convierte a las personas en objetos de placer, en lugar de reconocerlas como personas creadas a imagen de Dios.</p>
+  </div>
+
+  <!-- ¿Cómo nace la lujuria? -->
+  <div class="section-title"><i class="fas fa-seedling blue-icon"></i> ⚠️ ¿Cómo nace la lujuria?</div>
+  <div class="verse-card" style="border-left-color: #3bc0ff;">
+    <i class="fas fa-fire" style="color:#ffb347;"></i> <strong>Santiago 1:14-15</strong> <br>
+    <span style="font-style: italic;">“Cada uno es tentado, cuando de su propia concupiscencia es atraído y seducido. Entonces la concupiscencia, después que ha concebido, da a luz el pecado.”</span>
+  </div>
+  <div class="process-steps">
+    <span><i class="fas fa-eye"></i> Mirada</span>
+    <span><i class="fas fa-brain"></i> Pensamiento</span>
+    <span><i class="fas fa-heart"></i> Deseo</span>
+    <span><i class="fas fa-person-walking"></i> Decisión</span>
+    <span><i class="fas fa-skull"></i> Pecado</span>
+  </div>
+  <p style="text-align: center; font-weight: 300; background: #0f0713; padding: 0.4rem; border-radius: 40px; margin-bottom: 1.8rem;">Por eso la batalla comienza en la mente y el corazón.</p>
+
+  <!-- ¿Cómo vencer? -->
+  <div class="section-title"><i class="fas fa-shield-halved" style="color: #ffb347;"></i> ⚔️ ¿Cómo vencer la lujuria?</div>
+  <ul class="bullet-list">
+    <li><i class="fas fa-person-running"></i> <strong>1. Huye de la tentación</strong> — <em>2 Timoteo 2:22</em> “Huye también de las pasiones juveniles...” Dios no nos llama a jugar con el pecado, sino a alejarnos.</li>
+    <li><i class="fas fa-book-bible step-icon"></i> <strong>2. Llena tu mente con la Palabra</strong> — <em>Salmo 119:9,11</em> “¿Con qué limpiará el joven su camino?… En mi corazón he guardado tus dichos”.</li>
+    <li><i class="fas fa-dove" style="color:#3bc0ff;"></i> <strong>3. Camina en el Espíritu</strong> — <em>Gálatas 5:16</em> “Andad en el Espíritu, y no satisfagáis los deseos de la carne.”</li>
+    <li><i class="fas fa-eye-slash" style="color:#ffb347;"></i> <strong>4. Haz un pacto con tus ojos</strong> — <em>Job 31:1</em> “Hice pacto con mis ojos…” Lo que vemos alimenta nuestro corazón.</li>
+  </ul>
+
+  <!-- Cristo esperanza -->
+  <div style="margin: 2rem 0; padding: 1.5rem; background: #100c1a; border-radius: 40px; border: 1px solid #ffb34755;">
+    <h3 style="font-family: 'Cinzel'; color: #fadf9e;"><i class="fas fa-cross" style="color:#ffb347; margin-right: 12px;"></i>✝️ Cristo es nuestra esperanza</h3>
+    <p>Jesús fue tentado en todo, pero nunca pecó. <strong>Hebreos 4:15-16</strong> Él comprende nuestras luchas y nos invita a acercarnos con confianza para recibir misericordia y gracia en el momento oportuno.</p>
+    <p style="margin-top: 10px; background: #1f1428; padding: 0.4rem 1rem; border-radius: 30px;">El evangelio no solo perdona al que cae; también transforma al que se rinde a Cristo.</p>
+  </div>
+
+  <!-- Reflexión -->
+  <div class="section-title"><i class="fas fa-leaf" style="color: #6fcf97;"></i> 🌿 Reflexión</div>
+  <div style="background: #0f0b16; border-radius: 30px; padding: 1.5rem;">
+    <p><i class="fas fa-quote-right" style="color:#ffb347; font-size: 1.8rem; float: left; margin-right: 12px;"></i>La lujuria promete placer, pero deja vacío; promete libertad, pero esclaviza; promete satisfacción, pero roba la paz.</p>
+    <p style="margin-top: 14px;">Cristo ofrece algo mucho mejor: un corazón limpio, una conciencia restaurada y la libertad de vivir en santidad. La pureza no consiste únicamente en evitar ciertos actos, sino en amar a Dios con un corazón íntegro.</p>
+    <p style="margin-top: 12px; font-weight: 600; color: #f0d0a0;"><i class="fas fa-bolt" style="color:#3bc0ff;"></i> Cada batalla ganada comienza con una decisión diaria de mirar más a Cristo que a las tentaciones del mundo.</p>
+  </div>
+
+  <!-- Preguntas para meditar -->
+  <div class="section-title"><i class="fas fa-question-circle" style="color: #3bc0ff;"></i> 🤲 Preguntas para meditar</div>
+  <div class="preguntas">
+    <div class="pregunta-item"><i class="fas fa-brain"></i> ¿Qué cosas alimentan mi mente?</div>
+    <div class="pregunta-item"><i class="fas fa-person-walking"></i> ¿Huyo de la tentación o me acerco?</div>
+    <div class="pregunta-item"><i class="fas fa-gamepad"></i> ¿Mi entretenimiento me acerca a Cristo?</div>
+    <div class="pregunta-item"><i class="fas fa-hands-praying"></i> ¿Busco la ayuda del Espíritu Santo?</div>
+    <div class="pregunta-item" style="grid-column: span 2;"><i class="fas fa-hand-holding-heart"></i> ¿Creo que la gracia de Dios puede restaurar mis áreas de mayor debilidad?</div>
+  </div>
+
+  <!-- Versículo para memorizar -->
+  <div class="versiculo-memoria">
+    <i class="fas fa-book-open"></i>
+    <div class="texto">“Bienaventurados los de limpio corazón, porque ellos verán a Dios.”</div>
+    <div class="ref">— Mateo 5:8</div>
+  </div>
+
+  <!-- Verdad central -->
+  <div style="background: #110e1a; border-radius: 30px; padding: 1.5rem 2rem; border-left: 8px solid #ffb347; margin: 1.5rem 0;">
+    <p style="font-size: 1.1rem; font-weight: 500; color: #f5e6c0;">✨ <strong>Verdad central</strong> <br> La lujuria no se vence únicamente diciendo “no” al pecado; se vence diciendo “sí” a Cristo cada día. Cuanto más contemplamos su santidad, más nuestro corazón es transformado para amar lo que Él ama y rechazar lo que Él rechaza.</p>
+  </div>
+
+  <!-- Footer Pastor -->
+  <div class="footer-pastor">
+    <div><i class="fas fa-pen-fancy"></i> <span class="nombre">@✍🏿👨🏿‍✈️ Pastor Romel Tenorio M.</span></div>
+    <div class="ministerio"><i class="fas fa-shield-halved"></i> Lider del Ministerio Cristiano Internacional Policías 🚔 de Jesucristo Rey 👑</div>
+    <div style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;"><i class="fas fa-cross"></i> “La batalla no comienza con el acto, sino con el corazón.”</div>
+  </div>
+
+</div>
+</body>
+</html>
